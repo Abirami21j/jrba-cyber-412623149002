@@ -1,0 +1,10 @@
+type,value,source
+ip,203[.]0.113.45,mail1.eml
+domain,freemail[.]example,mail1.eml
+domain,mailer[.]cheap-bulk.example,mail1.eml
+domain,sembaruth1-portal[.]example,mail1.eml
+domain,sembaruthi-pharma[.]example,mail1.eml
+url,hxxp://sembaruth1-portal[.]example/login.php?u=priya.k,mail1.eml
+sha256,33c7bc0b47a7dbbccfa15c00d59928adb6132c5643a628dce6cf7dd68876730a,mail1.eml
+ip,203[.]0.113.88,mail4.eml
+domain,sembaruthl[.]example,mail4.eml

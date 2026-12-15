@@ -1,0 +1,4 @@
+file,setting,current,expected,finding
+sshd_config,permitrootlogin,yes,no,Root login should be disabled
+sshd_config,passwordauthentication,yes,no,Password authentication should be disabled
+sshd_config,x11forwarding,yes,no,X11 forwarding should be disabled

@@ -1,0 +1,19 @@
+title: Web Attack Pattern Detection
+id: f6b8c0d2-0006-4c1a-9e1b-5a1d2c3b4e06
+status: experimental
+description: Detects suspicious URL paths that may indicate attempts to exploit a public-facing application.
+author: Sembaruthi SOC trainee
+date: 2026-11-20
+logsource:
+  product: webserver
+  service: access
+detection:
+  selection:
+    suspicious_path: true
+  condition: selection
+falsepositives:
+  - Legitimate requests containing suspicious-looking path strings
+level: high
+tags:
+  - attack.initial_access
+  - attack.t1190

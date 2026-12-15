@@ -1,0 +1,19 @@
+title: New Local Account Created
+id: d4f6a8b0-0004-4c1a-9e1b-5a1d2c3b4e04
+status: experimental
+description: Detects creation of a new local user account.
+author: Sembaruthi SOC trainee
+date: 2026-11-20
+logsource:
+  product: linux
+  service: audit
+detection:
+  selection:
+    event: useradd
+  condition: selection
+falsepositives:
+  - Authorized administrator creating a new account
+level: high
+tags:
+  - attack.persistence
+  - attack.t1136.001
