@@ -48,4 +48,4 @@ Enable multi-factor authentication, implement login rate limiting, restrict admi
 | `10.20.0.31` | Internal | 8 failed attempts from an office PC. | Verify with the device owner. |
 | `198.51.100.110` | External | 4 failed login attempts. | Continue monitoring. |
 
-A successful login after numerous failed attempts is more serious than failed attempts alone because it may
+"A successful login after numerous failed attempts is more serious than failed attempts alone because it may indicate that an attacker has gained unauthorized access to the system. Further investigation is required to confirm the extent of the compromise."
