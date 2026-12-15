@@ -1,0 +1,13 @@
+id,asset,setting,found,recommended,vector,score,severity
+APP-2,shop web app,/product?id=,SQL injection input causes HTTP 500,Use parameterized SQL queries and validate product ID,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,9.8,Critical
+SSH-2,sshd,passwordauthentication,yes,no,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N,9.1,Critical
+SSH-1,sshd,permitrootlogin,yes,no,CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H,8.1,High
+WEB-1,nginx,autoindex,on,off,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,7.5,High
+WEB-3,nginx,limit_req,missing,limit_req on /api/login,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N,6.5,Medium
+APP-1,shop web app,/search?q=,Script input reflected in HTTP 200 response,Encode output and add Content Security Policy,CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,6.1,Medium
+SSH-6,sshd,allowusers,not set,AllowUsers with named admin accounts,CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L,5.6,Medium
+WEB-2,nginx,server_tokens,on (default),off,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N,5.3,Medium
+SSH-3,sshd,maxauthtries,10,4 or less,CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N,4.8,Medium
+WEB-5,nginx,Strict-Transport-Security,missing,max-age=31536000,CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N,4.2,Medium
+WEB-4,nginx,ssl_protocols,TLSv1 TLSv1.1 TLSv1.2,TLSv1.2 TLSv1.3,CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N,3.7,Low
+SSH-5,sshd,x11forwarding,yes,no,CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:L/I:N/A:N,2.6,Low
